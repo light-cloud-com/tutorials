@@ -47,6 +47,12 @@ Found a step that no longer matches the console, or stuck somewhere? Open the tu
 | 6/7 | [SaaS Part 6: Preview Every Pull Request](https://blog.light-cloud.com/tutorials/start-a-saas-part-6-previews) | 2026-11-25 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/42) |
 | 7/7 | [SaaS Part 7: Go Live With Real Payments](https://blog.light-cloud.com/tutorials/start-a-saas-part-7-go-live) | 2026-11-26 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/43) |
 
+## AI agents on Light Cloud
+
+| # | Tutorial | Published | Code | Thread |
+|---|---|---|---|---|
+| 1/15 | [How to Deploy an AI Agent: From Console to Live URL](https://blog.light-cloud.com/tutorials/deploy-an-ai-agent) | 2026-12-02 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/44) |
+
 ## Guides
 
 | # | Tutorial | Published | Code | Thread |
