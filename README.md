@@ -52,6 +52,8 @@ Found a step that no longer matches the console, or stuck somewhere? Open the tu
 | # | Tutorial | Published | Code | Thread |
 |---|---|---|---|---|
 | 1/15 | [How to Deploy an AI Agent: From Console to Live URL](https://blog.light-cloud.com/tutorials/deploy-an-ai-agent) | 2026-12-02 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/44) |
+| 2/15 | [What Is an AI Agent? Build One in the Console Without Code](https://blog.light-cloud.com/tutorials/what-is-an-ai-agent) | 2026-12-03 |  | [discuss](https://github.com/light-cloud-com/tutorials/discussions/45) |
+| 3/15 | [How to Write a System Prompt for an AI Agent](https://blog.light-cloud.com/tutorials/write-a-system-prompt) | 2026-12-04 |  | [discuss](https://github.com/light-cloud-com/tutorials/discussions/46) |
 
 ## Guides
 
