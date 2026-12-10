@@ -56,6 +56,7 @@ Found a step that no longer matches the console, or stuck somewhere? Open the tu
 | 3/15 | [How to Write a System Prompt for an AI Agent](https://blog.light-cloud.com/tutorials/write-a-system-prompt) | 2026-12-04 |  | [discuss](https://github.com/light-cloud-com/tutorials/discussions/46) |
 | 4/15 | [Your First AI API Request: Call an LLM With curl](https://blog.light-cloud.com/tutorials/first-ai-api-request) | 2026-12-06 |  | [discuss](https://github.com/light-cloud-com/tutorials/discussions/47) |
 | 5/15 | [Keep Your AI API Key Out of Your Code With Environment Variables](https://blog.light-cloud.com/tutorials/ai-api-key-environment-variables) | 2026-12-07 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/48) |
+| 6/15 | [Add an AI Chatbot to Your Next.js App: Support Chat for a SaaS](https://blog.light-cloud.com/tutorials/add-ai-chatbot-nextjs) | 2026-12-09 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/49) |
 
 ## Guides
 
