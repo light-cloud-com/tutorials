@@ -59,6 +59,7 @@ Found a step that no longer matches the console, or stuck somewhere? Open the tu
 | 6/15 | [Add an AI Chatbot to Your Next.js App: Support Chat for a SaaS](https://blog.light-cloud.com/tutorials/add-ai-chatbot-nextjs) | 2026-12-09 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/49) |
 | 7/15 | [Build an AI Agent in Python With FastAPI](https://blog.light-cloud.com/tutorials/ai-agent-python-fastapi) | 2026-12-11 |  | [discuss](https://github.com/light-cloud-com/tutorials/discussions/50) |
 | 8/15 | [AI Agent That Answers From Your PDFs and Web Pages](https://blog.light-cloud.com/tutorials/ai-agent-from-your-documents) | 2026-12-12 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/51) |
+| 9/15 | [Stream LLM Responses With Server-Sent Events and Avoid Timeouts](https://blog.light-cloud.com/tutorials/stream-llm-responses) | 2026-12-14 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/52) |
 
 ## Guides
 
