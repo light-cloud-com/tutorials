@@ -62,6 +62,7 @@ Found a step that no longer matches the console, or stuck somewhere? Open the tu
 | 9/15 | [Stream LLM Responses With Server-Sent Events and Avoid Timeouts](https://blog.light-cloud.com/tutorials/stream-llm-responses) | 2026-12-14 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/52) |
 | 10/15 | [LLM Function Calling: Let Your AI Agent Call Your Own API](https://blog.light-cloud.com/tutorials/llm-function-calling) | 2026-12-16 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/53) |
 | 11/15 | [Give Your AI Chatbot Memory With PostgreSQL](https://blog.light-cloud.com/tutorials/ai-chatbot-memory-postgres) | 2026-12-18 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/54) |
+| 12/15 | [How Much Does Your AI App Cost? Track LLM Spend per Feature](https://blog.light-cloud.com/tutorials/track-ai-costs) | 2026-12-19 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/55) |
 
 ## Guides
 
