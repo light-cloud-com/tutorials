@@ -64,6 +64,7 @@ Found a step that no longer matches the console, or stuck somewhere? Open the tu
 | 11/15 | [Give Your AI Chatbot Memory With PostgreSQL](https://blog.light-cloud.com/tutorials/ai-chatbot-memory-postgres) | 2026-12-18 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/54) |
 | 12/15 | [How Much Does Your AI App Cost? Track LLM Spend per Feature](https://blog.light-cloud.com/tutorials/track-ai-costs) | 2026-12-19 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/55) |
 | 13/15 | [Deploy an AI Agent by Describing It in a Chat](https://blog.light-cloud.com/tutorials/deploy-an-ai-agent-from-chat) | 2026-12-21 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/56) |
+| 14/15 | [Deploy an AI Agent From Claude Code With MCP](https://blog.light-cloud.com/tutorials/deploy-ai-agent-from-claude-code) | 2026-12-22 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/57) |
 
 ## Guides
 
