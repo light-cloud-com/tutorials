@@ -65,6 +65,7 @@ Found a step that no longer matches the console, or stuck somewhere? Open the tu
 | 12/15 | [How Much Does Your AI App Cost? Track LLM Spend per Feature](https://blog.light-cloud.com/tutorials/track-ai-costs) | 2026-12-19 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/55) |
 | 13/15 | [Deploy an AI Agent by Describing It in a Chat](https://blog.light-cloud.com/tutorials/deploy-an-ai-agent-from-chat) | 2026-12-21 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/56) |
 | 14/15 | [Deploy an AI Agent From Claude Code With MCP](https://blog.light-cloud.com/tutorials/deploy-ai-agent-from-claude-code) | 2026-12-22 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/57) |
+| 15/15 | [Use the OpenAI SDK With Gemini: Change One Base URL](https://blog.light-cloud.com/tutorials/openai-sdk-with-gemini) | 2026-12-23 | [code](https://github.com/light-cloud-com/tutorial-saas-starter) | [discuss](https://github.com/light-cloud-com/tutorials/discussions/58) |
 
 ## Guides
 
